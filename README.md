@@ -33,8 +33,8 @@ Build something out of whatever blocks you like, put a helm on it, and it's a re
 
 You don't need these, they're just extra!
 
-- [Create Fly](https://www.curseforge.com/minecraft/mc-mods/create-fly): a turning shaft powers the propeller or wheel it touches, no engine needed.
-- [Copycats+](https://www.curseforge.com/minecraft/mc-mods/createfly-copycats-port): copycats keep their look when they come along.
+- [Create Fly](https://www.curseforge.com/minecraft/mc-mods/create-fly): A turning shaft powers the propeller or wheel it touche.
+- [Copycats+](https://www.curseforge.com/minecraft/mc-mods/createfly-copycats-port): Copycats can help you get better designs and PodWorks builds!
 
 ## Installing
 
