@@ -10,7 +10,7 @@
 
 ### Cars, boats, planes and airships you can <u>*actually*</u> drive!
 
-Build something out of whatever blocks you like, put a helm on it, and it's a real vehicle. It runs on Fabric for Minecraft 26.1.2, 26.2, and 26.3, with or without Create Fly!
+Build something out of whatever blocks you like, put a helm on it, and it's a real vehicle. It runs on Fabric for Minecraft 26.1.2, 26.2, and 26.3, with or without Create Fly! (but I recommend you use it!)
 
 <p><em><strong>(find a full list of everything it does on <a href="https://www.curseforge.com/minecraft/mc-mods/samp-podworks">CurseForge</a>)</strong></em></p>
 
@@ -31,7 +31,7 @@ Build something out of whatever blocks you like, put a helm on it, and it's a re
 
 </div>
 
-You don't need these, they're just extra!
+Optional Mods!
 
 - [Create Fly](https://www.curseforge.com/minecraft/mc-mods/create-fly): A turning shaft powers the propeller or wheel it touche.
 - [Copycats+](https://www.curseforge.com/minecraft/mc-mods/createfly-copycats-port): Copycats can help you get better designs and PodWorks builds!
