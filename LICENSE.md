@@ -10,5 +10,7 @@ You may write and publish your own mods that depend on Samp Podworks. **Your mod
 ## Restrictions
 You may not copy, modify, decompile for redistribution, re-upload, or redistribute Samp Podworks, in whole or in part, or publish derivative works of it, without written permission from the author.
 
-## Third-Party Software & Dependencies
-Samp Podworks needs SampPhysics, which is a separate mod under its own license. Anything in Samp Podworks made by someone else, such as sounds, stays under its own license.
+## Sounds & SampPhysics
+The code, textures, models, UI, and font in Samp Podworks were all made by Samp. The sounds are [CC0](https://creativecommons.org/publicdomain/zero/1.0/) recordings from [freesound.org](https://freesound.org/), so this license doesn't cover them.
+
+SampPhysics is a separate mod with its own license.
